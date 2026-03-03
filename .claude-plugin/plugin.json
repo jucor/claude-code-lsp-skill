@@ -1,0 +1,11 @@
+{
+  "name": "lsp-setup",
+  "version": "1.0.0",
+  "description": "Skill for setting up Language Server Protocol (LSP) support in Claude Code, including installing binaries, configuring plugins, and building custom LSP plugins for unsupported languages",
+  "author": {
+    "name": "Julien Cornebise",
+    "url": "https://github.com/jucor"
+  },
+  "repository": "https://github.com/jucor/claude-code-lsp-skill",
+  "license": "MIT"
+}
